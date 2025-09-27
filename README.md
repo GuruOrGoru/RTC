@@ -1,6 +1,6 @@
-# Project learnfivr
+# Project RTC
 
-One Paragraph of project description goes here
+RTC stands for Ream Time Chat, this one comes with video and audio streaming via webRTC..
 
 ## Getting Started
 
